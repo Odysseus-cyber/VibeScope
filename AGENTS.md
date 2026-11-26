@@ -9,4 +9,3 @@
 - 更新公开接口时同步 docs/api-contract.md；更新指标时同步 dbt SQL 与 docs/metrics.md。
 - 使用 pytest 检查后端、前端构建检查类型、dbt build 验证 PostgreSQL 仓库。不得把 SQLite 测试描述为 PostgreSQL 已验证。
 - 不提交 .env、token、本地数据库、dbt 运行产物；不自动发布公网服务。
-test
